@@ -2,3 +2,7 @@ This document serves as our record of meeting minutes, providing a structured ov
 
 
 Meeting February 19th 2025: Beryl and Yanis will lead user authentication. We will research how messaging app works. We will start with designing the frontend. Wednesday's at 9pm we will have a weekly scrum meetings. We will finalize our approach in next week's meeting. Create the overall structure of the backend and frontend directories. 
+
+Meeting February 27th 2025: We will use the Samaya's code as a basis and build on it.
+Currently, the focus is to finish the Role-Based User Permission Epic.
+Next, the task to focus on will be to implement Real-Time Messaging in Channels.
