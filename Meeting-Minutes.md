@@ -6,3 +6,5 @@ Meeting February 19th 2025: Beryl and Yanis will lead user authentication. We wi
 Meeting February 27th 2025: We will use the Samaya's code as a basis and build on it.
 Currently, the focus is to finish the Role-Based User Permission Epic.
 Next, the task to focus on will be to implement Real-Time Messaging in Channels.
+
+Meeting March 6th 2025: Feature 1 is finished including, Google login, admin/member roles and regular login/signup. Salima will work on the UI design and Yanis will implement Beryl's feature 1 into the main branch. Also, a logout button will be added for the next sprint.
