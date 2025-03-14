@@ -8,3 +8,5 @@ Currently, the focus is to finish the Role-Based User Permission Epic.
 Next, the task to focus on will be to implement Real-Time Messaging in Channels.
 
 Meeting March 6th 2025: Feature 1 is finished including, Google login, admin/member roles and regular login/signup. Salima will work on the UI design and Yanis will implement Beryl's feature 1 into the main branch. Also, a logout button will be added for the next sprint.
+
+Meeting March 13th 2025: For next meeting, Selima will work on the design for the channels as well as the integration of Beryl-Liang-Login, Yanis will work on continuous integration with github actions, Karim will fix the summary prompt, and Abderrahmane and Selima will work on Direct Messaging.
